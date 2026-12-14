@@ -1,0 +1,37 @@
+
+
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Olive & Ember | Restaurant Demo</title>
+<meta name="description" content="A fictional restaurant website demo by WebOrbit.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;color:#263126;background:#fbf8f1;line-height:1.6}
+.wrap{width:min(1080px,92%);margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font-size:1.4rem;font-weight:bold;letter-spacing:.04em}nav a{margin-left:18px;text-decoration:none;color:#263126;font:600 .95rem Arial}
+.hero{min-height:540px;display:grid;align-items:center;background:linear-gradient(90deg,#14231de8,#14231d70),url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1800&q=85') center/cover;color:white}
+.hero h1{font-size:clamp(3rem,7vw,5.7rem);line-height:1.02;max-width:700px;margin:0}.hero p{font:1.1rem Arial;max-width:550px;color:#f1eadb}
+.btn{display:inline-block;background:#d7a85b;color:#18251c;padding:13px 20px;text-decoration:none;font:700 .9rem Arial;border-radius:3px;margin-top:12px}
+section{padding:70px 0}.kicker{text-transform:uppercase;letter-spacing:.18em;color:#a06d2d;font:700 .75rem Arial}
+h2{font-size:2.5rem;margin:8px 0 25px}.intro{max-width:700px;font-size:1.15rem;color:#586254}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.dish{background:white;padding:22px;border:1px solid #eee5d5}.dish h3{margin:0 0 8px}.price{color:#9a682b;font-weight:bold}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.gallery img{width:100%;height:210px;object-fit:cover}
+.contact{background:#1c2d23;color:#fff}.contact p{color:#e2e8dc}.contact a{color:#f4c979}
+footer{padding:24px 0;background:#111d17;color:#ddd;font: .9rem Arial}
+@media(max-width:650px){nav{display:none}.gallery{grid-template-columns:1fr 1fr}.gallery img{height:145px}section{padding:48px 0}}
+</style></head><body>
+<header class="wrap nav"><div class="logo">OLIVE <span style="color:#a06d2d">&</span> EMBER</div><nav><a href="#story">OUR STORY</a><a href="#menu">MENU</a><a href="#visit">VISIT</a></nav></header>
+<div class="hero"><div class="wrap"><div class="kicker" style="color:#f4c979">A FICTIONAL RESTAURANT DEMO</div>
+<h1>Good food.<br>Warm moments.</h1><p>Seasonal plates, thoughtful ingredients and a welcoming table. Discover the sample experience designed by WebOrbit.</p><a class="btn" href="#menu">EXPLORE THE MENU</a></div></div>
+<section class="wrap" id="story"><div class="kicker">Our story</div><h2>Made for gathering.</h2><p class="intro">Olive & Ember is a fictional neighbourhood restaurant concept. This demo shows how a restaurant can introduce its atmosphere, food and essential information online.</p></section>
+<section class="wrap" id="menu"><div class="kicker">A taste of the menu</div><h2>Guest favourites</h2><div class="menu">
+<div class="dish"><h3>Garden Herb Pasta</h3><p>Fresh herbs, seasonal vegetables and parmesan.</p><div class="price">₹320</div></div>
+<div class="dish"><h3>Ember-Grilled Paneer</h3><p>Smoky paneer with a bright house salad.</p><div class="price">₹280</div></div>
+<div class="dish"><h3>Roasted Tomato Soup</h3><p>Slow-roasted tomatoes, basil and toasted bread.</p><div class="price">₹180</div></div>
+</div><p style="font: .85rem Arial;color:#687568">Sample menu and prices for demonstration only.</p></section>
+<section class="wrap"><div class="kicker">A little atmosphere</div><h2>Inside the experience</h2><div class="gallery">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=80" alt="Restaurant interior">
+<img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80" alt="Fresh meal">
+<img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=900&q=80" alt="Restaurant dish"></div></section>
+<section class="contact" id="visit"><div class="wrap"><div class="kicker" style="color:#f4c979">Visit us</div><h2>We saved you a seat.</h2><p>This is a sample business. Replace this section with the real restaurant's verified address, opening hours and contact details before delivery.</p><p>Email: <a href="mailto:hello@example.com">hello@example.com</a></p></div></section>
+<footer><div class="wrap">Olive & Ember is a fictional demo concept created by WebOrbit.</div></footer>
+</body></html>
